@@ -1,0 +1,17 @@
+{
+  "name": "naver-blog-seo-tools",
+  "version": "0.1.0",
+  "description": "네이버 블로그 검색 노출 점검 도구 — 키워드 상위 글 분석, 내 글 검색 순위, 월간 검색수, 모바일 줄바꿈",
+  "license": "MIT",
+  "private": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/",
+    "rank": "node scripts/rank_check.js",
+    "top": "node scripts/keyword_top.js",
+    "keywords": "node scripts/keywords.js"
+  },
+  "dependencies": {
+    "playwright": "^1.64.1"
+  }
+}
